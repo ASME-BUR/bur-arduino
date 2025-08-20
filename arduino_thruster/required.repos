@@ -1,0 +1,5 @@
+repositories:
+    bur_interfaces:
+        type: git
+        url: https://github.com/ASME-BUR/bur-interfaces.git
+        version: main
